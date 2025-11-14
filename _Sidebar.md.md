@@ -15,8 +15,8 @@
 
 ### 🚀 Agile Workflow
 
-* [How the Practicum Works](Home#how-the-practicum-works-agile-sprints)
-* [Weekly Rhythm (2-Week Cycle)](Home#weekly-rhythm-two-week-cycle)
+* [How the Practicum Works](Agile-Workflow#how-the-practicum-works-agile-sprints)
+* [Weekly Rhythm (2-Week Cycle)](Agile-Workflow#weekly-rhythm-two-week-cycle)
 * [Team Weekly Meetings](Team-Weekly)
 * [Retrospectives](Retrospectives)
 
