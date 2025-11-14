@@ -20,8 +20,7 @@ The retrospective follows a structured process to ensure balanced participation 
 
 Before the discussion begins, everyone participates in a silent entry period:
 
-* Add thoughts or notes to the retrospective project board (usually categorized as "Good," "Bad," or "Idea").
-* Use the provided template (see link below) to guide your input.
+* Add thoughts or notes to the retrospective project board (we have many tags!).
 * Focus on **process, tools, and communication**, not specific people.
 
 ### 2. Review and Discussion
@@ -32,7 +31,7 @@ Before the discussion begins, everyone participates in a silent entry period:
 
 ### 3. Action Items
 
-Any improvement identified during the review must be converted into a clear, assigned, and trackable action item (e.g., a new GitHub Issue, a change to the wiki, or an adjustment to a meeting structure).
+Any improvement identified during the review must be converted into a clear, assigned, and trackable action item.
 
 ---
 
@@ -42,27 +41,10 @@ Any improvement identified during the review must be converted into a clear, ass
 
 We use the following template structure for our retrospective board/notes:
 
-> **[Link to Retrospective Template Here]**
+> **[Retrospective Template](https://github.com/orgs/SeattleColleges/projects/15)**
 
 ### Storage
 
 All historical retrospective notes and action items are tracked in a dedicated repository:
 
-> **[Link to Retrospective Repository/Project Board Here]**
-
-### Role Expectations
-
-| Role | Responsibility |
-| :--- | :--- |
-| **Project Manager (PM)** | Ensures all team members submit entries; facilitates the discussion; ensures action items are clear. |
-| **Lead Engineer** | Focuses discussion on technical blockers or workflow bottlenecks; helps assign technical action items. |
-| **All Students** | Contribute honestly and respectfully; assume positive intent; participate actively in discussion. |
-
----
-
-With the content for `Agile-Workflow`, `Team-Weekly`, and `Retrospectives` completed, your **Agile Workflow** section is now fully built out and mapped correctly in the sidebar!
-
-Which section would you like to build out next?
-
-1.  **Team Structure & Roles** (Org chart, responsibilities)
-2.  **Team Directory** (Current cohort, assignments)
+> **[Retrospective Repo](https://github.com/SeattleColleges/Retrospectives)**
