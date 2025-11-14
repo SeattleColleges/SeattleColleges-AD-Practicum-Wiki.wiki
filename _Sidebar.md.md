@@ -1,6 +1,5 @@
 # 📚 Practicum Wiki
 
-* [**Landing**](Landing-Page)
 * [**Home**](Home)
 
 ---
@@ -15,7 +14,7 @@
 
 ### 🚀 Agile Workflow
 
-* [How the Practicum Works](Agile-Workflow#how-the-practicum-works-agile-sprints)
+* [How the Practicum Works](Agile-Workflow)
 * [Weekly Rhythm (2-Week Cycle)](Agile-Workflow#weekly-rhythm-two-week-cycle)
 * [Team Weekly Meetings](Team-Weekly)
 * [Retrospectives](Retrospectives)
