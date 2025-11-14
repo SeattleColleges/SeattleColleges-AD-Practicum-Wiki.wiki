@@ -2,6 +2,6 @@
 1. [Branch Creation](branch-creation)
 1. [Draft and Regular PRs](draft-and-regular-prs)
 1. [Commit Messages](commit-messages)
-1. [Merge Conflicts](merge-conflicts)
+1. [Merge Conflicts](resolving-merge-conflicts)
 1. [PR Review Process](pr-review-process)
 1. [PR Reviews vs Comments](pr-reviews-vs-comments)
