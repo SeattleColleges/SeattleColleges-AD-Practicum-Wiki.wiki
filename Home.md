@@ -1,7 +1,5 @@
 # 🌟 Welcome to the Applications Development (AD) Practicum Wiki
 
----
-
 ## Program Overview
 
 The **Applications Development (AD) BAS degree** at North Seattle College (NSC) prepares students for entry-level roles in:
