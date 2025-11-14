@@ -1,6 +1,6 @@
 # 📚 Practicum Wiki
 
-* [**Landing**](Landing Page#welcome-to-the-applications-development-(ad)-practicum-wiki)
+* [**Landing**](Landing Page#welcome)
 * [**Home**](Home)
 
 ---
