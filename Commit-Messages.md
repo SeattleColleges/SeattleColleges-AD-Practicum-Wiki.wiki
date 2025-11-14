@@ -127,4 +127,4 @@ Problem: too vague — lacks explanation of what changed and why.
 ---
 
 ## 🔗 Next Step  
-➡️ Proceed to: **[Resolving Merge Conflicts](Merge-Conflicts)**
+➡️ Proceed to: **[Resolving Merge Conflicts](resolving-Merge-Conflicts)**
