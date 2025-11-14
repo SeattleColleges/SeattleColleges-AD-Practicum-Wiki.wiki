@@ -1,5 +1,6 @@
 # 📚 Practicum Wiki
 
+* [**Landing**](Landing Page)
 * [**Home**](Home)
 
 ---
