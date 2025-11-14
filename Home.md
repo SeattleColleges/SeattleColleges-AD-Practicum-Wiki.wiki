@@ -23,7 +23,7 @@ The AD program emphasizes **hands-on learning** built around four core technical
 
 ---
 
-## Mission Statement 🧭 
+## Mission Statement
 
 Our team operates as a collaborative, student-driven organization that mimics **real-world tech environments**. We are committed to fulfilling our roles with integrity, empathy, and mutual respect.
 
@@ -43,7 +43,7 @@ We aim to foster a **professional, inclusive, and growth-oriented culture** wher
 
 ---
 
-## Practicum Expectations ✅ 
+## Practicum Expectations
 
 All practicum students—Engineers, PMs, Leads, and support roles are expected to adhere to the following professional standards:
 
