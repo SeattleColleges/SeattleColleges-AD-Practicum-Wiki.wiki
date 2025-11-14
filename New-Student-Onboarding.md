@@ -2,16 +2,19 @@ Welcome to the Applications Development Practicum! This checklist is your starti
 
 ---
 
-## Step 1: Account Creation & Access
+## Step 1: Required Accounts
 
-Ensure you have signed up for, and have access to, all required platforms. **Do this first.**
+To work effectively within the practicum, you must have the following accounts set up.
 
-* **GitHub:** Sign up and set up your profile. Your GitHub handle is your primary Practicum identity.
-    * ➡️ [GitHub Sign-up Link]
-* **Slack Workspace:** Join the team's official Slack workspace for all communication.
-    * ➡️ [Slack Invite Link]
-* **Team Drive/Email:** Ensure you can access the shared folder for documents and resources.
-    * ➡️ [Google/Microsoft Login Link]
+> **⚠️ ATTENTION:** Starting Spring 2025 you will be required to use your **Seattle Colleges email** for Notion and Figma access. It is advised to change your Slack email to a personal one after you graduate so that you do not lose access.
+
+| Platform | Purpose & Access Notes |
+| :--- | :--- |
+| **GitHub** | **Primary code hub.** You should already have a GitHub account. To request access to project repositories, you must reach out to the TPM or Security Administrator. Be sure to add your name to your GitHub profile so we know who you are! |
+| **Slack** | **Day-to-day communication.** You should already be on Slack. If you are not, contact @[Jesse Caddell] or @[BC Ko]. |
+| **Figma** | **UI/UX Design.** Used for mockups, prototypes, and user experience flows. |
+| **Postman** | **API Testing.** Built-in API client for creating and sending HTTP, GraphQL, and gRPC requests to test API functionality and retrieve data. |
+| **Notion** | **Legacy Documentation.** Currently serves as a secondary wiki. If you are tasked with doing research, it is advised to make a Notion page so the rest of the team can see your work. You will need to request access for editing permissions from @[Jesse Caddell] or @[BC Ko]. |
 
 ---
 
