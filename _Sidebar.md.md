@@ -7,9 +7,9 @@
 
 ### 💡 Program Basics
 
-* [Program Overview](Home#program-overview)
-* [Mission Statement](Home#mission-statement)
-* [Practicum Expectations](Home#practicum-expectations)
+* [Program Overview](Program-Basics#program-overview)
+* [Mission Statement](Program-Basics#mission-statement)
+* [Practicum Expectations](Program-Basics#practicum-expectations)
 
 ---
 
