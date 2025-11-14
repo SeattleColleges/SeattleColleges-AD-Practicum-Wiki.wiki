@@ -1,5 +1,3 @@
-# Team Weekly Meetings
-
 Our primary gathering is held every **Monday at 6:00 PM**. The structure of the meeting alternates based on where we are in the two-week sprint cycle.
 
 ---
