@@ -1,4 +1,4 @@
-Our primary gathering is held every **Monday at 6:00 PM**. The structure of the meeting alternates based on where we are in the two-week sprint cycle.
+Our primary gathering is held every **Monday at 6:00 PM**. The structure of the meeting alternates based on where we are in the two-week sprint cycle. We still host our team weekly within Notion, which can be found [here](https://www.notion.so/813db3232f9b45e2ab5a56959ec78bb3?v=0d0f19aa5d9f47b0946f281af934f4c4).
 
 ---
 
