@@ -1,4 +1,4 @@
-# 🌟 Welcome to the Applications Development (AD) Practicum Wiki
+# Welcome to the Applications Development (AD) Practicum Wiki 🌟
 
 ---
 
@@ -23,7 +23,7 @@ The AD program emphasizes **hands-on learning** built around four core technical
 
 ---
 
-## 🧭 Mission Statement
+## Mission Statement 🧭 
 
 Our team operates as a collaborative, student-driven organization that mimics **real-world tech environments**. We are committed to fulfilling our roles with integrity, empathy, and mutual respect.
 
@@ -43,7 +43,7 @@ We aim to foster a **professional, inclusive, and growth-oriented culture** wher
 
 ---
 
-## ✅ Practicum Expectations
+## Practicum Expectations ✅ 
 
 All practicum students—Engineers, PMs, Leads, and support roles are expected to adhere to the following professional standards:
 
@@ -58,7 +58,7 @@ All practicum students—Engineers, PMs, Leads, and support roles are expected t
 
 ---
 
-## ⚙️ How the Practicum Works: Agile Sprints
+## How the Practicum Works: Agile Sprints ⚙️ 
 
 The practicum is designed to emulate **industry workflows** in a supportive academic environment. We operate in **two-week sprints**, with a structure modeled after real Agile development teams.
 
@@ -137,7 +137,7 @@ After the main agenda is complete, we move into the Developer Meeting. This is o
 
 ---
 
-## 🗓️ Weekly Rhythm (Two-Week Cycle)
+## Weekly Rhythm (Two-Week Cycle) 🗓️ 
 
 | Activity | Week 1: Planning & Development | Week 2: Development & Retrospective | Ongoing (Throughout Both Weeks) |
 | :--- | :--- | :--- | :--- |
@@ -148,7 +148,7 @@ After the main agenda is complete, we move into the Developer Meeting. This is o
 
 ---
 
-## 🆘 How to Ask for Help
+## How to Ask for Help 🆘 
 
 We encourage questions! You are **not expected to know everything**. Never hesitate to ask for help!
 
