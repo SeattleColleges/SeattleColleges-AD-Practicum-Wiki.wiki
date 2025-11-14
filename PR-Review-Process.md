@@ -9,7 +9,7 @@ This guide explains how to review a PR, how to test it locally, and how to leave
 Navigate to the repository’s **Pull Requests** tab and look for PRs labeled as needing review.
 
 Example:  
-<img width="1103" height="350" alt="f1" src="https://github.com/user-attachments/assets/7215cc4f-7dd3-4344-bdea-9f3aa872b91d" />
+<img width="900" height="300" alt="f1" src="https://github.com/user-attachments/assets/7215cc4f-7dd3-4344-bdea-9f3aa872b91d" />
 
 Open the PR and review the description.  
 A good PR description should tell you:
