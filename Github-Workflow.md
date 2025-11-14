@@ -4,4 +4,3 @@
 1. [Commit Messages](commit-messages)
 1. [Merge Conflicts](resolving-merge-conflicts)
 1. [PR Review Process](pr-review-process)
-1. [PR Reviews vs Comments](pr-reviews-vs-comments)
