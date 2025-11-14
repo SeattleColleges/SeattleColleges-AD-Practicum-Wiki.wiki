@@ -1,6 +1,6 @@
 # 📚 Practicum Wiki
 
-* [**Home**](Home)
+* [**Home**](1.Home)
 
 ---
 
