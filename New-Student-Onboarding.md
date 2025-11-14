@@ -11,7 +11,7 @@ To work effectively within the practicum, you must have the following accounts s
 | Platform | Purpose & Access Notes |
 | :--- | :--- |
 | **GitHub** | **Primary code hub.** You should already have a GitHub account. To request access to project repositories, you must reach out to the TPM or Security Administrator. Be sure to add your name to your GitHub profile so we know who you are! |
-| **Slack** | **Day-to-day communication.** You should already be on Slack. If you are not, contact @[Jesse Caddell] or @[BC Ko]. |
+| **Slack** | **Day-to-day communication.** You should already be on Slack. If you are not, contact your instructor. |
 | **Figma** | **UI/UX Design.** Used for mockups, prototypes, and user experience flows. |
 | **Postman** | **API Testing.** Built-in API client for creating and sending HTTP, GraphQL, and gRPC requests to test API functionality and retrieve data. |
 | **Notion** | **Legacy Documentation.** Currently serves as a secondary wiki. If you are tasked with doing research, it is advised to make a Notion page so the rest of the team can see your work. You will need to request access for editing permissions from @[Jesse Caddell] or @[BC Ko]. |
