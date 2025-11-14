@@ -32,6 +32,7 @@
 ### 🔧 Guides & Resources
 
 * [Technical Guides Hub](Guides-and-Resources)
+    * [Github Workflow](Github-Workflow)
 
 ---
 
