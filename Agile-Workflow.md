@@ -1,3 +1,4 @@
+## How the practicum works
 The Applications Development Practicum follows an Agile methodology, designed to emulate professional industry workflows in a supportive academic environment.
 
 We operate in **two-week sprints**, which is the fundamental unit of work tracking, development, and delivery.
