@@ -16,11 +16,23 @@
 
 * [How the Practicum Works](Home#how-the-practicum-works-agile-sprints)
 * [Weekly Rhythm (2-Week Cycle)](Home#weekly-rhythm-two-week-cycle)
+* [Team Weekly Meetings](Team-Weekly)
+* [Retrospectives](Retrospectives)
 
 ---
 
-### 💬 Support & Guides
+### 🧑‍💻 Onboarding & Team
 
-* [How to Ask for Help](Home#how-to-ask-for-help)
-* [Git & GitHub Workflow](Git-and-GitHub-Workflow)
-* [Tools & Resources](Tools-and-Resources)
+* [New Student Onboarding](New-Student-Onboarding)
+* [Team Structure & Roles](Team-Structure-and-Roles)
+* [Team Directory](Team-Directory)
+
+---
+
+### 📁 Projects
+
+* [Active Projects](Active-Projects)
+    * [NSC Events](NSC-Events)
+    * [AD Program Website](AD-Program-Website)
+    * [Geek Girl Con](Geek-Girl-Con)
+    * [Next Wave Dev](Next-Wave-Dev)
