@@ -42,7 +42,7 @@ These guides cover essential team processes, workflow, and professional conduct.
 * **GitHub Workflow:** Understand the 7-step process from Issue Creation to PR Review.
     * ➡️ **[GitHub Workflow](Guides-and-Resources#github-workflow)** guide
 * **Code of Conduct:** Review the professional and ethical standards for team membership.
-    * ➡️ **[Code of Conduct](Guides-and-Resources#code-of-conduct)** section
+    * ➡️ **[Code of Conduct](code-of-conduct)** section
 
 ---
 
