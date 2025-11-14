@@ -58,4 +58,4 @@ extensive documentation can be found on [github docs](https://docs.github.com/en
 ---
 
 ## 🔗 Next Step  
-➡️ Proceed to: **[Pull Requests & Draft Pull Requests](Pull-Requests)**
+➡️ Proceed to: **[Pull Requests & Draft Pull Requests](Pull Requests & Draft Pull Requests)**
