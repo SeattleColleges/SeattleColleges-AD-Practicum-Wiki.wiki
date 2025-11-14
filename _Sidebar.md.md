@@ -29,6 +29,12 @@
 
 ---
 
+### 🔧 Guides & Resources
+
+* [Technical Guides Hub](Guides-and-Resources)
+
+---
+
 ### 📁 Projects
 
 * [Active Projects](Active-Projects)
