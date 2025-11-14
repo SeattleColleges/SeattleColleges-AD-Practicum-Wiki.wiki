@@ -1,4 +1,3 @@
-# 🌟 Welcome to the Applications Development (AD) Practicum Wiki
 
 ## Program Overview
 
