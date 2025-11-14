@@ -33,7 +33,11 @@
 
 * [Technical Guides Hub](Guides-and-Resources)
     * [Github Workflow](Github-Workflow)
-
+    * [Git & IDE / Text Editor Setup](IDE-Setup)
+    * [Coding Standards](Coding-Standards)
+    * [Engineering Best Practices](Engineering-Best-Practices)
+    * [Security Guidelines](Security-Guidelines)
+    * [Github Workflow](Automated-Workflows)
 ---
 
 ### 📁 Projects
