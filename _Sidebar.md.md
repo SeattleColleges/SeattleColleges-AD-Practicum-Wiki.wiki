@@ -4,20 +4,17 @@
 
 ---
 
-### ⚙️ Program Overview
+### 💡 Program Basics
 
+* [Program Overview](Home#program-overview)
 * [Mission Statement](Home#mission-statement)
 * [Practicum Expectations](Home#practicum-expectations)
 
 ---
 
-### 🚀 Agile Workflow (How We Work)
+### 🚀 Agile Workflow
 
-* [Weekly Updates](Home#1-weekly-updates-start-of-every-monday-meeting)
-* [Sprint Planning](Home#2-sprint-planning-held-at-the-start-of-each-sprint)
-* [Sprint Retrospective](Home#3-sprint-retrospective-week-2-of-the-sprint)
-* [Parking Lot](Home#4-parking-lot)
-* [Developer Meeting](Home#5-developer-meeting-after-main-agenda)
+* [How the Practicum Works](Home#how-the-practicum-works-agile-sprints)
 * [Weekly Rhythm (2-Week Cycle)](Home#weekly-rhythm-two-week-cycle)
 
 ---
