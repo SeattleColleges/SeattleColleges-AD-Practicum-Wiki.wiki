@@ -11,7 +11,7 @@ The GitHub Workflow covers the complete lifecycle of contributing code to our pr
 2. [Branch Creation](Branch-Creation)  
 3. [Pull Requests & Draft Pull Requests](Pull-Requests)  
 4. [Commit Messages](Commit-Messages)  
-5. [Resolving Merge Conflicts](Merge-Conflicts)  
+5. [Resolving Merge Conflicts](resolving-Merge-Conflicts)  
 6. [PR Review Process](PR-Review-Process)
 
 These steps ensure consistency, reduce errors, and support collaborative development across teams.
