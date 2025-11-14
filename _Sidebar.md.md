@@ -37,7 +37,7 @@
     * [Coding Standards](Coding-Standards)
     * [Engineering Best Practices](Engineering-Best-Practices)
     * [Security Guidelines](Security-Guidelines)
-    * [Github Workflow](Automated-Workflows)
+    * [Automated Workflows](Automated-Workflows)
     * [Code of Conduct](Code-of-Conduct)
     * [FAQ](FAQ)
 ---
