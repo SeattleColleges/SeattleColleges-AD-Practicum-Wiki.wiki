@@ -11,4 +11,4 @@ This wiki is your **centralized guide** for all team policies, processes, and pr
 
 * **New Students:** Start with the **[New Student Onboarding](New-Student-Onboarding)** page for setup guides and checklists.
 * **Workflow:** Understand our two-week cycle on the **[Team Weekly Meetings](Team-Weekly)** page.
-* **Expectations:** Review the core professional expectations in the **[Practicum Expectations](Home#practicum-expectations)** section.
+* **Expectations:** Review the core professional expectations in the **[Practicum Expectations](Program-Basics#practicum-expectations)** section.
