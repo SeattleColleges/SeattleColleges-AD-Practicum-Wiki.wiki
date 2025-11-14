@@ -61,7 +61,7 @@ If instructions for testing are not clear, leave a comment asking for details.
 ## 🗂 Step 2: Review the Code Changes
 
 Navigate to the **Files Changed** tab:
-<img width="1954" height="196" alt="f3" src="https://github.com/user-attachments/assets/5fc28cef-2298-4aa8-b4c8-02cba873af6a" />
+<img width="1172" height="118" alt="f3" src="https://github.com/user-attachments/assets/5fc28cef-2298-4aa8-b4c8-02cba873af6a" />
 
 
 Look for:
@@ -82,7 +82,7 @@ If something needs clarification or improvement, leave a **line comment** direct
 
 Click **Review Changes**:
 
-<img width="809" height="628" alt="f4" src="https://github.com/user-attachments/assets/ca19a722-79ab-4242-b9bd-fe76c77ea72a" />
+<img width="485" height="377" alt="f4" src="https://github.com/user-attachments/assets/ca19a722-79ab-4242-b9bd-fe76c77ea72a" />
 
 
 Choose your review type:
