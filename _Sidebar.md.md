@@ -7,7 +7,7 @@
 ### ⚙️ Program Overview
 
 * [Mission Statement](Home#mission-statement)
-* [Practicum Expectations](Home#practicum-expectations)
+* [Practicum Expectations](Home#expectations)
 
 ---
 
