@@ -1,5 +1,3 @@
-# 🧑‍💻 New Student Onboarding: Get Started!
-
 Welcome to the Applications Development Practicum! This checklist is your starting point for setting up your environment and getting access to all team resources.
 
 ---
