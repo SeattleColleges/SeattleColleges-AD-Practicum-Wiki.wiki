@@ -1,4 +1,4 @@
-# 🌟 Welcome to the Applications Development (AD) Practicum Wiki
+## 🌟 Welcome to the Applications Development (AD) Practicum Wiki
 
 
 The Applications Development Practicum is a capstone experience designed to emulate a professional, real-world development environment using modern Agile methodologies.
