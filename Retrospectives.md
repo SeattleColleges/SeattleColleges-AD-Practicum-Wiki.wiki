@@ -1,5 +1,3 @@
-# Retrospectives
-
 The Sprint Retrospective is a key meeting held at the end of every two-week sprint (on the second Monday). Its purpose is to foster a culture of **continuous improvement** by reflecting on the past sprint.
 
 ---
