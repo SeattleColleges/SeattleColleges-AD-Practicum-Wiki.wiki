@@ -39,14 +39,6 @@
     * [Automated Workflows](Automated-Workflows)
     * [Code of Conduct](Code-of-Conduct)
     * [FAQ](FAQ)
-* [Git & IDE / Text Editor Setup](IDE-Setup)
-* [Coding Standards](Coding-Standards)
-* [Engineering Best Practices](Engineering-Best-Practices)
-* [Security Guidelines](Security-Guidelines)
-* [Automated Workflows & CI/CD](Automated-Workflows)
-* [Project Maintenance & Deployment](Project-Maintenance)
-* [Code of Conduct](Code-of-Conduct)
-* [FAQ](FAQ)
 
 ---
 
