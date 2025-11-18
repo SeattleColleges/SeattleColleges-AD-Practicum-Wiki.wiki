@@ -107,14 +107,7 @@
     * [Geek Girl Con](Geek-Girl-Con)
     * [Next Wave Dev](Next-Wave-Dev)
 * Archived Projects
-    * [NSC Events](NSC-Events)
-    * [NSC Events](NSC-Events)
-    * [NSC Events](NSC-Events)
-    * [NSC Events](NSC-Events)
-
-<details>
-  <summary>Dropdown Title</summary>
-  
-  This is the content that will be hidden until the dropdown is clicked.
-  You can include other Markdown elements here, like lists, code blocks, or links.
-</details>
+    * [Placeholder](Placeholder)
+    * [Placeholder](Placeholder)
+    * [Placeholder](Placeholder)
+    * [Placeholder](Placeholder)
