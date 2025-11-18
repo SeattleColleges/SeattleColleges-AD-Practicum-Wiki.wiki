@@ -33,13 +33,14 @@
 <summary>
   <a href="Github-Workflow">Github Workflow</a>
 </summary>
-<li><a href="Issue-Creation">Issue Creation</a><br></li>
-<li><a href="branch-creation">Branch Creation</a><br></li>
-<li><a href="draft-and-regular-prs">Draft and Regular PRs</a><br></li>
-<li><a href="commit-messages">Commit Messages</a><br></li>
-<li><a href="resolving-merge-conflicts">Merge Conflicts</a><br></li>
-<li><a href="pr-review-process">PR Review Process</a></li>
-</details>
+
+<ul> <li><a href="Issue-Creation">Issue Creation</a></li>
+  <li><a href="branch-creation">Branch Creation</a></li>
+  <li><a href="draft-and-regular-prs">Draft and Regular PRs</a></li>
+  <li><a href="commit-messages">Commit Messages</a></li>
+  <li><a href="resolving-merge-conflicts">Merge Conflicts</a></li>
+  <li><a href="pr-review-process">PR Review Process</a></li>
+</ul> </details>
 
 * [Git & IDE / Text Editor Setup](IDE-Setup)
 * [Coding Standards](Coding-Standards)
