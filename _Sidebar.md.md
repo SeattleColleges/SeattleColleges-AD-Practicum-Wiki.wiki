@@ -101,7 +101,7 @@
 
 ### 📁 Projects
 
-* [Active Projects](Active-Projects)
+* Active Projects
     * [NSC Events](NSC-Events)
     * [AD Program Website](AD-Program-Website)
     * [Geek Girl Con](Geek-Girl-Con)
