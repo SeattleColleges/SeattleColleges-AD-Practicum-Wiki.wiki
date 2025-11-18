@@ -30,13 +30,15 @@
 
 ### 🔧 Guides & Resources
 <details>
-<summary>[Github Workflow](Github-Workflow)</summary>
-[Issue Creation](Issue-Creation)
-[Branch Creation](branch-creation)
-[Draft and Regular PRs](draft-and-regular-prs)
-[Commit Messages](commit-messages)
-[Merge Conflicts](resolving-merge-conflicts)
-[PR Review Process](pr-review-process)
+<summary>
+  <a href="Github-Workflow">Github Workflow</a>
+</summary>
+<a href="Issue-Creation">Issue Creation</a><br>
+<a href="branch-creation">Branch Creation</a><br>
+<a href="draft-and-regular-prs">Draft and Regular PRs</a><br>
+<a href="commit-messages">Commit Messages</a><br>
+<a href="resolving-merge-conflicts">Merge Conflicts</a><br>
+<a href="pr-review-process">PR Review Process</a>
 </details>
 
 * [Git & IDE / Text Editor Setup](IDE-Setup)
