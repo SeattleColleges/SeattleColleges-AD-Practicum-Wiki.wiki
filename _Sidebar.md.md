@@ -93,13 +93,8 @@
   </ul>
 </details>
 
-<details>
-  <summary><a href="Code-of-Conduct">Code of Conduct</a></summary>
-</details>
-
-<details>
-  <summary><a href="FAQ">FAQ</a></summary>
-</details>
+* [Code of Conduct](Code-of-Conduct)
+* [FAQ](FAQ)
 
 
 ---
