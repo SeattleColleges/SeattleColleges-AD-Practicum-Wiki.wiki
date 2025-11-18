@@ -30,15 +30,20 @@
 
 ### 🔧 Guides & Resources
 
-* [Technical Guides Hub](Guides-and-Resources)
-    * [Github Workflow](Github-Workflow)
-    * [Git & IDE / Text Editor Setup](IDE-Setup)
-    * [Coding Standards](Coding-Standards)
-    * [Engineering Best Practices](Engineering-Best-Practices)
-    * [Security Guidelines](Security-Guidelines)
-    * [Automated Workflows](Automated-Workflows)
-    * [Code of Conduct](Code-of-Conduct)
-    * [FAQ](FAQ)
+* [Github Workflow](Github-Workflow)
+    *[Issue Creation](Issue-Creation)
+    *[Branch Creation](branch-creation)
+    *[Draft and Regular PRs](draft-and-regular-prs)
+    *[Commit Messages](commit-messages)
+    *[Merge Conflicts](resolving-merge-conflicts)
+    *[PR Review Process](pr-review-process)
+* [Git & IDE / Text Editor Setup](IDE-Setup)
+* [Coding Standards](Coding-Standards)
+* [Engineering Best Practices](Engineering-Best-Practices)
+* [Security Guidelines](Security-Guidelines)
+* [Automated Workflows](Automated-Workflows)
+* [Code of Conduct](Code-of-Conduct)
+* [FAQ](FAQ)
 
 ---
 
