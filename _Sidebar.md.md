@@ -45,6 +45,7 @@
 <details>
 
   <summary><a href="IDE-Setup">Git & IDE / Text Editor Setup</a></summary>
+<ul> <li><a href="Issue-Creation">Issue Creation</a></li>
   </details>
 
 <details>
