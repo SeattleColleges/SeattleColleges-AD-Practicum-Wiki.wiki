@@ -1,6 +1,7 @@
 # 📚 Practicum Wiki
 
 * [**Home**](Home)
+* [Technical Hub](Guides-and-Resources)
 
 ---
 
