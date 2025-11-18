@@ -31,12 +31,12 @@
 ### 🔧 Guides & Resources
 
 * [Github Workflow](Github-Workflow)
-    *[Issue Creation](Issue-Creation)
-    *[Branch Creation](branch-creation)
-    *[Draft and Regular PRs](draft-and-regular-prs)
-    *[Commit Messages](commit-messages)
-    *[Merge Conflicts](resolving-merge-conflicts)
-    *[PR Review Process](pr-review-process)
+    * [Issue Creation](Issue-Creation)
+    * [Branch Creation](branch-creation)
+    * [Draft and Regular PRs](draft-and-regular-prs)
+    * [Commit Messages](commit-messages)
+    * [Merge Conflicts](resolving-merge-conflicts)
+    * [PR Review Process](pr-review-process)
 * [Git & IDE / Text Editor Setup](IDE-Setup)
 * [Coding Standards](Coding-Standards)
 * [Engineering Best Practices](Engineering-Best-Practices)
