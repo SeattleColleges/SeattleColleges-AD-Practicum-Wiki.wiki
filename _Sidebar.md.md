@@ -42,13 +42,33 @@
   <li><a href="pr-review-process">PR Review Process</a></li>
 </ul> </details>
 
-* [Git & IDE / Text Editor Setup](IDE-Setup)
-* [Coding Standards](Coding-Standards)
-* [Engineering Best Practices](Engineering-Best-Practices)
-* [Security Guidelines](Security-Guidelines)
-* [Automated Workflows](Automated-Workflows)
-* [Code of Conduct](Code-of-Conduct)
-* [FAQ](FAQ)
+<details>
+  <summary><a href="IDE-Setup">Git & IDE / Text Editor Setup</a></summary>
+  </details>
+
+<details>
+  <summary><a href="Coding-Standards">Coding Standards</a></summary>
+  </details>
+
+<details>
+  <summary><a href="Engineering-Best-Practices">Engineering Best Practices</a></summary>
+  </details>
+
+<details>
+  <summary><a href="Security-Guidelines">Security Guidelines</a></summary>
+  </details>
+
+<details>
+  <summary><a href="Automated-Workflows">Automated Workflows</a></summary>
+  </details>
+
+<details>
+  <summary><a href="Code-of-Conduct">Code of Conduct</a></summary>
+  </details>
+
+<details>
+  <summary><a href="FAQ">FAQ</a></summary>
+  </details>
 
 ---
 
