@@ -43,34 +43,63 @@
   <li><a href="pr-review-process">PR Review Process</a></li>
 </ul> </details>
 <details>
-
   <summary><a href="IDE-Setup">Git & IDE / Text Editor Setup</a></summary>
-<ul> <li><a href="Issue-Creation">Issue Creation</a></li>
-  </details>
+  <ul>
+    <li><a href="IDE-Setup#installation-and-configuration">Installation & Configuration</a></li>
+    <li><a href="IDE-Setup#best-practices">Best Practices</a></li>
+  </ul>
+</details>
 
 <details>
   <summary><a href="Coding-Standards">Coding Standards</a></summary>
-  </details>
+  <ul>
+    <li><a href="Coding-Standards#language-specific-standards">Language-Specific Standards</a></li>
+    <li><a href="Coding-Standards#linting-and-formatting">Linting & Formatting</a></li>
+  </ul>
+</details>
 
 <details>
   <summary><a href="Engineering-Best-Practices">Engineering Best Practices</a></summary>
-  </details>
+  <ul>
+    <li><a href="Engineering-Best-Practices#testing">Testing</a></li>
+    <li><a href="Engineering-Best-Practices#documentation">Documentation</a></li>
+  </ul>
+</details>
 
 <details>
   <summary><a href="Security-Guidelines">Security Guidelines</a></summary>
-  </details>
+  <ul>
+    <li><a href="Security-Guidelines#dependency-management">Dependency Management</a></li>
+    <li><a href="Security-Guidelines#api-keys-and-secrets">API Keys & Secrets</a></li>
+  </ul>
+</details>
 
 <details>
-  <summary><a href="Automated-Workflows">Automated Workflows</a></summary>
-  </details>
+  <summary><a href="Automated-Workflows">Automated Workflows & CI/CD</a></summary>
+  <ul>
+    <li><a href="Automated-Workflows#code-linting">Code Linting</a></li>
+    <li><a href="Automated-Workflows#automated-tests">Automated Tests</a></li>
+    <li><a href="Automated-Workflows#ci-pipelines">CI Pipelines</a></li>
+    <li><a href="Automated-Workflows#cd-pipelines">CD Pipelines</a></li>
+    <li><a href="Automated-Workflows#issueops">IssueOps</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary><a href="Project-Maintenance-and-Deployment">Project Maintenance & Deployment</a></summary>
+  <ul>
+    <li><a href="Project-Maintenance-and-Deployment#deployment-flow">Deployment Flow</a></li>
+    <li><a href="Project-Maintenance-and-Deployment#database-management">Database Management</a></li>
+  </ul>
+</details>
 
 <details>
   <summary><a href="Code-of-Conduct">Code of Conduct</a></summary>
-  </details>
+</details>
 
 <details>
   <summary><a href="FAQ">FAQ</a></summary>
-  </details>
+</details>
 
 
 ---
