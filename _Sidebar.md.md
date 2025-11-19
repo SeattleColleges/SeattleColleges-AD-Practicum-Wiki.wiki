@@ -61,8 +61,8 @@
 <details>
   <summary><a href="Engineering-Best-Practices">Engineering Best Practices</a></summary>
   <ul>
-    <li><a href="Engineering-Best-Practices#testing">Testing</a></li>
-    <li><a href="Engineering-Best-Practices#documentation">Documentation</a></li>
+    <li><a href="testing">Testing</a></li>
+    <li><a href="documentation">Documentation</a></li>
   </ul>
 </details>
 
