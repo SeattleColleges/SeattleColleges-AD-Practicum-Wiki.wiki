@@ -53,8 +53,8 @@
 <details>
   <summary><a href="Coding-Standards">Coding Standards</a></summary>
   <ul>
-    <li><a href="Coding-Standards#language-specific-standards">Language-Specific Standards</a></li>
-    <li><a href="Coding-Standards#linting-and-formatting">Linting & Formatting</a></li>
+    <li><a href="language-specific-standards">Language-Specific Standards</a></li>
+    <li><a href="linting-and-formatting">Linting & Formatting</a></li>
   </ul>
 </details>
 
