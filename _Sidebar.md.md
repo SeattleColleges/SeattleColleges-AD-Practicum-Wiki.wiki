@@ -45,8 +45,8 @@
 <details>
   <summary><a href="IDE-Setup">Git & IDE / Text Editor Setup</a></summary>
   <ul>
-    <li><a href="IDE-Setup#installation-and-configuration">Installation & Configuration</a></li>
-    <li><a href="IDE-Setup#best-practices">Best Practices</a></li>
+    <li><a href="installation-and-configuration">Installation & Configuration</a></li>
+    <li><a href="best-practices">Best Practices</a></li>
   </ul>
 </details>
 
