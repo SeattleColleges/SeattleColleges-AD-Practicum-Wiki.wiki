@@ -69,8 +69,8 @@
 <details>
   <summary><a href="Security-Guidelines">Security Guidelines</a></summary>
   <ul>
-    <li><a href="Security-Guidelines#dependency-management">Dependency Management</a></li>
-    <li><a href="Security-Guidelines#api-keys-and-secrets">API Keys & Secrets</a></li>
+    <li><a href="dependency-management">Dependency Management</a></li>
+    <li><a href="api-keys-and-secrets">API Keys & Secrets</a></li>
   </ul>
 </details>
 
