@@ -77,11 +77,11 @@
 <details>
   <summary><a href="Automated-Workflows">Automated Workflows & CI/CD</a></summary>
   <ul>
-    <li><a href="Automated-Workflows#code-linting">Code Linting</a></li>
-    <li><a href="Automated-Workflows#automated-tests">Automated Tests</a></li>
-    <li><a href="Automated-Workflows#ci-pipelines">CI Pipelines</a></li>
-    <li><a href="Automated-Workflows#cd-pipelines">CD Pipelines</a></li>
-    <li><a href="Automated-Workflows#issueops">IssueOps</a></li>
+    <li><a href="code-linting">Code Linting</a></li>
+    <li><a href="automated-tests">Automated Tests</a></li>
+    <li><a href="ci-pipelines">CI Pipelines</a></li>
+    <li><a href="cd-pipelines">CD Pipelines</a></li>
+    <li><a href="issueops">IssueOps</a></li>
   </ul>
 </details>
 
