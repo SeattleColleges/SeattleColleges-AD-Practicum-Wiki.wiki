@@ -278,3 +278,135 @@ These CLI best practices help you work safely and efficiently with Git, avoid me
 </details>
 
 ---
+
+## 4. Structuring Local Project Folders
+
+A clean workspace prevents confusion, avoids duplicate clones, and makes navigating between practicum repos far easier. Below is a recommended folder organization that aligns with how most students work.
+
+---
+
+<details>
+  <summary><strong>View Recommended Folder Structure</strong></summary>
+  <br />
+
+  A clean school-focused structure might look like:
+
+  ```
+  E:/
+    Academics/
+      NSC_Dev_Repos/
+        GeekGirlCon/
+        NSC_Events/
+        SeattleColleges_AD_Website/
+      Mobile-App-Project/
+      Web-Fundamentals/
+      Data-Analysis-Labs/
+      Cloud-Computing/
+      NSC_Class_Notes/
+      NSC_Archived/
+  ```
+
+  Or, on macOS/Linux:
+
+  ```
+  ~/Documents/
+    NSC_Dev_Repos/
+      GeekGirlCon/
+      NSC_Events/
+      SeattleColleges_AD_Website/
+      Mobile-App-Project/
+      Web-Fundamentals/
+      Data-Science-Labs/
+      Cloud-Computing/
+    NSC_Class_Notes/
+    NSC_Archived/
+  ```
+
+  ### Why this format works
+  - Groups all **school-related repos** together  
+  - Keeps your workspace consistent across classes  
+  - Makes it easy for instructors and TAs to follow your setup  
+  - Prevents “where did I clone this?” issues  
+  - Scales well as you take more classes  
+
+</details>
+
+---
+
+<details>
+  <summary><strong>View Best Practices for Folder Organization</strong></summary>
+  <br />
+
+  ### Do:
+  - Keep **ALL school repos** inside one root folder (e.g., `NSC_Dev_Repos`)  
+  - Use clear names for each repo or assignment  
+  - Keep folder depth shallow  
+  - Separate personal and school work  
+  - Archive old quarters so your current quarter stays clean  
+
+  ### Don’t:
+  - Scatter repos across Desktop, Downloads, and Documents  
+  - Keep multiple clones of the same repo  
+  - Rename a cloned repo folder manually (breaks Git remotes)  
+  - Nest repos inside each other (causes Git to break)  
+
+</details>
+
+---
+
+<details>
+  <summary><strong>View Tips for Managing Multiple Repos</strong></summary>
+  <br />
+
+  ### VS Code Workspaces
+  Create a workspace file to organize multiple class repos:
+
+  ```json
+  {
+    "folders": [
+      { "path": "GeekGirlCon" },
+      { "path": "Mobile-App-Project" },
+      { "path": "Web-Fundamentals" }
+    ]
+  }
+  ```
+
+  ### WebStorm
+  - Use the **Projects** panel to pin each repo  
+  - Avoid opening the entire parent folder as a project  
+    (JetBrains tools don’t like nested .git directories)
+
+  ### Android Studio
+  - Each Android project should be in its own folder  
+  - Avoid nested folder levels (Gradle performance suffers)  
+
+</details>
+
+---
+
+<details>
+  <summary><strong>View Folder Hygiene & Maintenance Tips</strong></summary>
+  <br />
+
+  ### Weekly Cleanup Recommendations
+  - Delete unused clones  
+  - Clear local branches you no longer need  
+    ```bash
+    git branch -d <branch>
+    ```
+  - Archive previous-quarter repos into an `NSC_Archived` folder  
+
+  ### If switching machines:
+  - NEVER copy repo folders manually between computers  
+  - ALWAYS re-clone from GitHub:
+    ```bash
+    git clone <repo-url>
+    ```
+
+  ### Good Long-Term Habits
+  - Keep class repos and personal repos in separate top-level folders  
+  - Give repos meaningful names that match the project  
+  - Use cloud storage backups for your workspace folder (OneDrive, Google Drive, etc.)  
+
+</details>
+
