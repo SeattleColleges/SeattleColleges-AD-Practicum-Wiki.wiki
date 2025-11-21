@@ -36,5 +36,3 @@ Use the links below to access detailed instructions for setting up your environm
 
 * **[Installation & Configuration](installation-and-configuration)**: Step-by-step guide for installing Git, your chosen IDE/Text Editor, and configuring essential plugins or settings.
 * **[Best Practices](best-practices)**: Recommended workflows, shortcuts, and configurations to maximize your productivity.
-
----
