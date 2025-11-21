@@ -1,5 +1,10 @@
 This page outlines recommended habits, tools, and workflow patterns to help you work efficiently with Git, VS Code, WebStorm, Android Studio, and the command line. These practices ensure code quality, reduce errors, and support smooth collaboration across our practicum teams.
 
+## Quick Navigation
+- [1. Useful IDE Extensions & Plugins](Best-Practices#1-useful-ide-extensions--plugins)
+- [2. Recommended Keyboard Shortcuts](Best-Practices#2-recommended-keyboard-shortcuts)
+- [3. Command Line Workflow Tips](Best-Practices#3-command-line-workflow-tips)
+- [4. Structuring Local Project Folders](Best-Practices#4-structuring-local-project-folders)
 ---
 
 ## 1. Useful IDE Extensions & Plugins
