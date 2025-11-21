@@ -38,5 +38,3 @@ Use the links below to access detailed instructions for setting up your environm
 * **[Best Practices](best-practices)**: Recommended workflows, shortcuts, and configurations to maximize your productivity.
 
 ---
-
-Would you like to start outlining the content for the **Installation & Configuration** section next?
