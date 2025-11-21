@@ -88,8 +88,8 @@
 <details>
   <summary><a href="Project-Maintenance-and-Deployment">Project Maintenance & Deployment</a></summary>
   <ul>
-    <li><a href="Project-Maintenance-and-Deployment#deployment-flow">Deployment Flow</a></li>
-    <li><a href="Project-Maintenance-and-Deployment#database-management">Database Management</a></li>
+    <li><a href="deployment-flow">Deployment Flow</a></li>
+    <li><a href="database-management">Database Management</a></li>
   </ul>
 </details>
 
