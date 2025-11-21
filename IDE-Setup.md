@@ -34,8 +34,8 @@ An IDE typically includes:
 
 Use the links below to access detailed instructions for setting up your environment:
 
-* **[Installation & Configuration](IDE-Setup#installation-and-configuration)**: Step-by-step guide for installing Git, your chosen IDE/Text Editor, and configuring essential plugins or settings.
-* **[Best Practices](IDE-Setup#best-practices)**: Recommended workflows, shortcuts, and configurations to maximize your productivity.
+* **[Installation & Configuration](installation-and-configuration)**: Step-by-step guide for installing Git, your chosen IDE/Text Editor, and configuring essential plugins or settings.
+* **[Best Practices](best-practices)**: Recommended workflows, shortcuts, and configurations to maximize your productivity.
 
 ---
 
