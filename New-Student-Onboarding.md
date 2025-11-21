@@ -6,7 +6,7 @@ Welcome to the Applications Development Practicum! This checklist is your starti
 
 To work effectively within the practicum, you must have the following accounts set up.
 
-> **⚠️ ATTENTION:** Starting Spring 2025 you will be required to use your **Seattle Colleges email** for Notion and Figma access. It is advised to change your Slack email to a personal one after you graduate so that you do not lose access.
+> **⚠️ ATTENTION:** Starting Spring 2025 you will be required to use your **Seattle Colleges email** for Notion and Figma access. It is advised to change your Notion email to a personal one after you graduate so that you do not lose access.
 
 | Platform | Purpose & Access Notes |
 | :--- | :--- |
