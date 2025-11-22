@@ -5,17 +5,7 @@ This page outlines the required tools and rules used across student projects, wi
 
 ---
 
-## Quick Navigation
-
-- [Prettier Rules](linting-and-formatting#prettier-rules)
-- [ESLint Conventions](linting-and-formatting#eslint-conventions)
-- [Auto-Formatting Code](linting-and-formatting#auto-formatting-code)
-- [File & Folder Naming Standards](linting-and-formatting#file--folder-naming-standards)
-
----
-
 ## Prettier Rules
-(Anchor: `linting-and-formatting#prettier-rules`)
 
 <details>
   <summary><strong>View Prettier Rules</strong></summary>
@@ -28,7 +18,7 @@ This page outlines the required tools and rules used across student projects, wi
   Most practicum repos include a pre-configured `.prettierrc` file.  
   Example configuration:
 
-  <```json>
+  ```json
   {
     "singleQuote": true,
     "semi": false,
@@ -36,7 +26,7 @@ This page outlines the required tools and rules used across student projects, wi
     "trailingComma": "es5",
     "printWidth": 80
   }
-  <```>
+  ```
 
   ### Best Practices
   - Enable **Format on Save** in your IDE  
@@ -52,7 +42,6 @@ This page outlines the required tools and rules used across student projects, wi
 ---
 
 ## ESLint Conventions
-(Anchor: `linting-and-formatting#eslint-conventions`)
 
 <details>
   <summary><strong>View ESLint Conventions</strong></summary>
@@ -69,7 +58,7 @@ This page outlines the required tools and rules used across student projects, wi
   - Common React/Expo pitfalls  
 
   ### Example ESLint Config
-  <```json>
+  ```json
   {
     "extends": [
       "eslint:recommended",
@@ -83,7 +72,7 @@ This page outlines the required tools and rules used across student projects, wi
       "@typescript-eslint/no-explicit-any": "warn"
     }
   }
-  <```>
+  ```
 
   ### General ESLint Practices
   - Fix all lint errors before submitting a PR  
@@ -99,7 +88,6 @@ This page outlines the required tools and rules used across student projects, wi
 ---
 
 ## Auto-Formatting Code
-(Anchor: `linting-and-formatting#auto-formatting-code`)
 
 <details>
   <summary><strong>View Auto-Formatting Instructions</strong></summary>
@@ -114,12 +102,12 @@ This page outlines the required tools and rules used across student projects, wi
   - Verify Prettier is selected as the default formatter  
 
   ### Set Default Formatter
-  <```json>
+  ```json
   {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": true
   }
-  <```>
+  ```
 
   ---
 
@@ -144,7 +132,6 @@ This page outlines the required tools and rules used across student projects, wi
 ---
 
 ## File & Folder Naming Standards
-(Anchor: `linting-and-formatting#file--folder-naming-standards`)
 
 <details>
   <summary><strong>View Naming Standards</strong></summary>
@@ -182,7 +169,7 @@ This page outlines the required tools and rules used across student projects, wi
 
   ### Folder Structure Patterns
   - Group by **feature**, not file type (for most JS/TS projects):  
-    <```>
+    ```
     src/
       login/
         LoginScreen.tsx
@@ -191,7 +178,7 @@ This page outlines the required tools and rules used across student projects, wi
       dashboard/
         DashboardScreen.tsx
         dashboardStyles.ts
-    <```>
+    ```
 
   - For Python, group modules by function or purpose  
   - For SQL, group schema files by domain or migration number  
