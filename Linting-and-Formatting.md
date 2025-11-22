@@ -6,7 +6,7 @@ This page outlines the required tools and rules used across student projects, wi
 ---
 
 ## Prettier Rules
-**:warning:PRETTIER MAY NOT BE IN USE CURRENTLY:warning:**)
+**:warning:PRETTIER MAY NOT BE IN USE CURRENTLY:warning:**
 
 <details>
   <summary><strong>View Prettier Rules</strong></summary>
