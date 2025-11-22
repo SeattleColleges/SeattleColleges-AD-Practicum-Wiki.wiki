@@ -129,7 +129,7 @@ Use the sections below to learn the expectations for each language used in the p
   - Indent subqueries consistently  
 
   ### Example Formatting
-  <```sql>
+  ```sql
   WITH active_users AS (
       SELECT id, name
       FROM users
@@ -138,7 +138,7 @@ Use the sections below to learn the expectations for each language used in the p
   SELECT *
   FROM active_users
   ORDER BY name;
-  <```>
+  ```
 
   ### Naming Conventions
   - snake_case for table and column names  
