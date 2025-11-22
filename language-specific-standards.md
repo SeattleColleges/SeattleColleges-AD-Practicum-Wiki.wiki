@@ -48,7 +48,6 @@ Use the sections below to learn the expectations for each language used in the p
 ---
 
 ## JavaScript / TypeScript
-(Anchor: `language-specific-standards#javascript--typescript`)
 
 <details>
   <summary><strong>View JavaScript / TypeScript Standards</strong></summary>
@@ -84,7 +83,6 @@ Use the sections below to learn the expectations for each language used in the p
 ---
 
 ## Python
-(Anchor: `language-specific-standards#python`)
 
 <details>
   <summary><strong>View Python Standards</strong></summary>
@@ -115,7 +113,6 @@ Use the sections below to learn the expectations for each language used in the p
 ---
 
 ## SQL
-(Anchor: `language-specific-standards#sql`)
 
 <details>
   <summary><strong>View SQL Standards</strong></summary>
@@ -155,7 +152,6 @@ Use the sections below to learn the expectations for each language used in the p
 ---
 
 ## Additional Languages
-(Anchor: `language-specific-standards#additional-languages`)
 
 <details>
   <summary><strong>View Additional Languages Standards</strong></summary>
