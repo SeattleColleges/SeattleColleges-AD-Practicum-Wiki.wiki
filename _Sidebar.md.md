@@ -93,6 +93,7 @@
   </ul>
 </details>
 
+* [Service Setup Guides](Service-Setup-Guides)
 * [Code of Conduct](Code-of-Conduct)
 * [FAQ](FAQ)
 

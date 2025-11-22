@@ -1,8 +1,13 @@
 _coming soon!_
 
+---
 
+## 📚 Service Setup Documentation
 
-Documents:
+For detailed instructions on setting up external services used in this project, refer to:
 
-[S3 Bucket Setup & env Config.pdf](https://github.com/user-attachments/files/23666380/S3.Bucket.Setup.env.Config.pdf)<br>
-[SendGrid Setup.pdf](https://github.com/user-attachments/files/23666381/SendGrid.Setup.pdf)
+**[Service Setup Guides](Service-Setup-Guides)**
+
+Available guides:
+- **Amazon S3 Bucket Setup & Environment Configuration** – [PDF Guide](./docs/S3%20Bucket%20Setup%20&%20env%20Config.pdf)
+- **SendGrid Email Service Setup** – [PDF Guide](./docs/SendGrid%20Setup.pdf)

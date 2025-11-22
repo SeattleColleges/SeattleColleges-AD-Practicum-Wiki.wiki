@@ -31,6 +31,8 @@ Install and configure all essential tools needed for development.
 
 > **Need help with setup?** The **[Git and IDE/Text Editors](Guides-and-Resources#git-and-ide/text-editors)** guide provides step-by-step installation instructions.
 
+> **Setting up external services?** The **[Service Setup Guides](Service-Setup-Guides)** page provides detailed instructions for configuring S3, SendGrid, and other integrations.
+
 ---
 
 ## Step 3: Required Reading & Review

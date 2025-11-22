@@ -111,6 +111,20 @@ This explains what happens automatically when you push code.
 
 ---
 
+## 🔧 Service Setup Guides
+
+Step-by-step guides for configuring external services and integrations used in our projects.
+
+### **Available Guides:**
+- **Amazon S3 Bucket Setup** – Cloud storage configuration with environment variables  
+- **SendGrid Email Service** – Email delivery setup and API key management  
+
+Each guide includes detailed instructions with screenshots to ensure proper configuration.
+
+➡️ **[Service Setup Guides](Service-Setup-Guides)** – Complete documentation and PDF guides
+
+---
+
 ## 📜 Code of Conduct
 *(Insert or link the program’s full Code of Conduct here.)*
 
