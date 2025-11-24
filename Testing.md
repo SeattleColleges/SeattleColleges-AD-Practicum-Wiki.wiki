@@ -16,7 +16,7 @@ This page outlines the core testing expectations for practicum projects, includi
 
 ## Unit Test Structure
 
-<details>
+
   <summary><strong>View Unit Test Guidelines</strong></summary>
   <br />
 
@@ -63,7 +63,7 @@ This page outlines the core testing expectations for practicum projects, includi
 
   *(Tools depend on course track — check your project requirements.)*
 
-/details
+
 
 ---
 
@@ -117,9 +117,6 @@ This page outlines the core testing expectations for practicum projects, includi
 <details>
   <summary><strong>View UI / Snapshot Testing</strong></summary>
   <br />
-
-  *This section is a placeholder until we finalize UI testing tools.*  
-  However, here is the planned direction:
 
   ### Snapshot Testing
   Used for:
@@ -188,5 +185,5 @@ This page outlines the core testing expectations for practicum projects, includi
 
   Always check your project’s README and ask your PM or Lead Engineer if unsure.
 
-</details>
+
 
