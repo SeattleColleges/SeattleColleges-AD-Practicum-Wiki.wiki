@@ -5,14 +5,6 @@ This page outlines the core testing expectations for practicum projects, includi
 
 ---
 
-## Quick Navigation
-
-- [Unit Test Structure](testing#unit-test-structure)
-- [Integration Testing Expectations](testing#integration-testing-expectations)
-- [UI / Snapshot Testing](testing#ui--snapshot-testing)
-- [When Tests Are Required](testing#when-tests-are-required)
-
----
 
 ## Unit Test Structure
 <details>
