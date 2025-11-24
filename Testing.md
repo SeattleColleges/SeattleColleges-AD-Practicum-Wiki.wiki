@@ -16,10 +16,6 @@ This page outlines the core testing expectations for practicum projects, includi
 
 ## Unit Test Structure
 
-
-  <summary><strong>View Unit Test Guidelines</strong></summary>
-  <br />
-
   Unit tests focus on validating the smallest pieces of code:  
   **functions, utilities, classes, components, logic blocks.**
 
