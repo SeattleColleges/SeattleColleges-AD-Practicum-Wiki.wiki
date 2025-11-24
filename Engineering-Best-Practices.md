@@ -20,7 +20,7 @@ Includes:
 
 ---
 
-### Documentation
+### [Documentation](Documentation)
 Learn how to communicate clearly through documentation that supports teammates now and in future quarters.
 Includes:
 - README structure & expectations
