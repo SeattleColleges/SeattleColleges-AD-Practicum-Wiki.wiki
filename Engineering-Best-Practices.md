@@ -7,7 +7,7 @@ The pages below provide standards, examples, and processes that will help your t
 
 ## Topics Covered
 
-### 🔹 Testing
+### [Testing](Testing)
 Learn how to validate functionality, prevent regressions, and ensure stability before code is merged.
 Includes:
 - Unit testing fundamentals
@@ -20,7 +20,7 @@ Includes:
 
 ---
 
-### 🔹 Documentation
+### Documentation
 Learn how to communicate clearly through documentation that supports teammates now and in future quarters.
 Includes:
 - README structure & expectations
