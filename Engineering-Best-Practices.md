@@ -16,8 +16,6 @@ Includes:
 - Peer review testing expectations
 - Tools & frameworks used in class
 
-**Link:** *(coming soon)*
-
 ---
 
 ### [Documentation](Documentation)
@@ -29,7 +27,6 @@ Includes:
 - Commenting & code documentation standards
 - Developer handoff & archival standards
 
-**Link:** *(coming soon)*
 
 ---
 
