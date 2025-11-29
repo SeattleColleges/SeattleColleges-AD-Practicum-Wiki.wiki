@@ -115,9 +115,6 @@ This may expand later, but at this time Firebase does not manage authentication,
 | `GeekGirlCon Android App` | com.geekgirlcon.geekgirlcon | Live notification delivery |
 | `GeekGirlCon Development` | com.nscapplicationdevelopment.geekgirlconexpo | Internal testing & staging notifications |
 
-<details>
-  <summary><strong>Click to expand Firebase usage details</strong></summary>
-  <br />
 
   ### Firebase Responsibilities (Current Scope)
   - Receives Expo push tokens for Android devices
@@ -134,7 +131,6 @@ This may expand later, but at this time Firebase does not manage authentication,
   > Full integration doc coming soon:  
   **[Firebase Integration Guide](firebase-integration)**
 
-</details>
 
 ---
 
