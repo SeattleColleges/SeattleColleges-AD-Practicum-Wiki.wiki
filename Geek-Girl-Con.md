@@ -1,5 +1,3 @@
-# GeekGirlCon – Mobile App Project
-
 This is an active real-world client project.  
 The mobile application provides convention attendees with a way to access schedules, event details, maps, and announcements before and during the conference.
 
@@ -143,6 +141,68 @@ Emulator setup instructions now live on their own page:
 > ❗ Testing on a real device is recommended when working with notifications, EAS builds, or camera access.
 
 ---
+
+## 🔹 Common Issues & Fixes
+
+Below are frequently encountered setup problems and how to resolve them.  
+New issues will be added as we encounter them during development.
+
+---
+
+### 1. **`adb is not a recognized command`**
+
+This means **ADB is not installed** or **not included in your PATH**.
+
+<details>
+  <summary><strong>Fix – Install or enable Android SDK Platform-Tools</strong></summary>
+  <br />
+
+  1. Open **Android Studio**  
+  2. Go to:  
+     **File → Settings → Appearance & Behavior → System Settings → Android SDK**
+  3. Select the **SDK Tools** tab  
+  4. Ensure **Android SDK Platform-Tools** is checked  
+  5. Click **Apply / OK** to install if missing  
+
+</details>
+
+<details>
+  <summary><strong>Fix – Add ADB to PATH permanently (Windows)</strong></summary>
+  <br />
+
+  1. Open Start menu → search **Environment Variables**  
+  2. Select **Edit the system environment variables**  
+  3. Click **Environment Variables…**  
+  4. Under **User Variables → Path → Edit**  
+  5. Click **New** and add this path:
+
+  ```
+  C:\Users\YOUR-USERNAME\AppData\Local\Android\Sdk\platform-tools
+  ```
+
+  6. Close terminals and reopen  
+  7. Test with:
+
+  ```bash
+  adb version
+  ```
+
+  You should now see version information instead of an error.
+
+</details>
+
+---
+
+### 2. *(Placeholder Issue)*
+
+Problem:
+
+Solution:
+
+*(Will populate as we discover more issues during development.)*
+
+---
+
 
 ## Upcoming Wiki Sub-Pages To Build
 
