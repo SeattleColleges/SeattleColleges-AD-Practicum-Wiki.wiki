@@ -39,7 +39,7 @@ Use the pages below as reference for secure development.
   - Use secret managers when available (GitHub, Firebase, AWS, etc.)
 
   Full guide:  
-  ▶ https://github.com/SeattleColleges/SeattleColleges-AD-Practicum-Wiki/wiki/api-keys-and-secrets
+  ▶ [[API Keys & Secrets]]
 
 </details>
 
@@ -66,7 +66,7 @@ Use the pages below as reference for secure development.
   - Knowing when to upgrade vs replace packages
 
   Full guide:  
-  ▶ https://github.com/SeattleColleges/SeattleColleges-AD-Practicum-Wiki/wiki/dependency-management
+  ▶ [[Dependency Management]]
 
 </details>
 
