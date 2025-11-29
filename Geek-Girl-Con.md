@@ -110,10 +110,10 @@ This may expand later, but at this time Firebase does not manage authentication,
 
 **We maintain TWO Firebase projects**, mirroring our EAS structure.
 
-| Firebase Project | Environment |
-|------------------|-------------|
-| `geekgirlcon-production` | Live notification delivery |
-| `geekgirlcon-development` | Internal testing & staging notifications |
+| Firebase Project | Package Name | Environment |
+|------------------|--------------|-------------|
+| `GeekGirlCon Android App` | com.geekgirlcon.geekgirlcon | Live notification delivery |
+| `GeekGirlCon Development` | com.nscapplicationdevelopment.geekgirlconexpo | Internal testing & staging notifications |
 
 <details>
   <summary><strong>Click to expand Firebase usage details</strong></summary>
