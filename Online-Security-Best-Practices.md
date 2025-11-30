@@ -172,7 +172,7 @@ Encrypted Communication = Signal / Slack w/ MFA / ProtonMail
 
 ---
 
-# 🔧 Tools & Resources (Non-overlapping content only)
+# 🔧 Tools & Resources
 
 <details>
 <summary><strong>Security Tools You May Need</strong></summary>
