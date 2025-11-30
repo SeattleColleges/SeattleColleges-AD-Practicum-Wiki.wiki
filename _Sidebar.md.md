@@ -71,6 +71,7 @@
   <ul>
     <li><a href="dependency-management">Dependency Management</a></li>
     <li><a href="api-keys-&-secrets">API Keys & Secrets</a></li>
+    <li><a href="online-security-best-practices">Online Security Best Practices</a></li>
   </ul>
 </details>
 
