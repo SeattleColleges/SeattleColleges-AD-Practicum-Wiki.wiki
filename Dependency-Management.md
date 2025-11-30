@@ -1,4 +1,3 @@
-# Dependency Management
 
 Managing dependencies is essential for keeping projects stable, secure, and maintainable.  
 This page explains **how to safely upgrade packages**, audit for vulnerabilities, track changes, and prevent breaking updates — all without introducing instability into shared repos.
