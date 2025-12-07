@@ -9,7 +9,7 @@ This section includes standards and guides related to automation across multiple
 
 ## Subpages
 
-### 🔹 [Code Linting & Formatting Checks](Code-Linting-Page)  
+### 🔹 [Code Linting & Formatting Checks](Code-Linting)  
 Automatically enforce formatting (Prettier), naming standards, and lint rules across the codebase whenever developers open a PR.  
 **Link:** *(will point to page)*
 
