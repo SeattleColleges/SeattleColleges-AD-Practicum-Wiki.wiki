@@ -10,7 +10,7 @@ This section includes standards and guides related to automation across multiple
 ## Subpages
 
 ### 🔹 [Code Linting & Formatting Checks](Code-Linting)  
-Automatically enforce formatting (Prettier), naming standards, and lint rules across the codebase whenever developers open a PR.  
+Automatically enforce formatting, naming standards, and lint rules across the codebase whenever developers open a PR.  
 
 ### 🔹 [Automated Tests](Automated-Tests)  
 Run unit, integration, and snapshot tests on every push or PR into main branches.  
