@@ -13,19 +13,19 @@ This section includes standards and guides related to automation across multiple
 Automatically enforce formatting (Prettier), naming standards, and lint rules across the codebase whenever developers open a PR.  
 **Link:** *(will point to page)*
 
-### 🔹 Automated Tests  
+### 🔹 [Automated Tests](Automated-Tests)  
 Run unit, integration, and snapshot tests on every push or PR into main branches.  
 **Link:** *(will point to page)*
 
-### 🔹 CI Pipelines  
+### 🔹 [CI Pipelines](CI-Pipelines)  
 Define workflows that validate builds, run scripts, and ensure code quality before merging.  
 **Link:** *(will point to page)*
 
-### 🔹 CD Pipelines  
+### 🔹 [CD Pipelines](CD-Pipelines)  
 Automate deployments to production, staging, or testing environments.  
 **Link:** *(will point to page)*
 
-### 🔹 IssueOps  
+### 🔹 [IssueOps](IssueOps)  
 Automate project management actions like assigning tasks, setting labels, syncing project boards, and enforcing PR rules.  
 **Link:** *(will point to page)*
 
