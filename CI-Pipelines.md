@@ -192,21 +192,4 @@ This page explains how CI pipelines work in our organization, and how they may d
 
 </details>
 
----
-
-## Summary
-
-<details>
-  <summary><strong>Click to view summary</strong></summary>
-  <br />
-
-  - CI pipelines **protect the codebase**
-  - They **must run before deployment**
-  - NSC Events is the most advanced example
-  - CI should exist in all practicum repos
-  - Students are encouraged to use templates and expand them
-
-  CI is not optional — it is modern engineering standard practice.
-
-</details>
 
