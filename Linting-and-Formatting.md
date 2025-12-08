@@ -8,8 +8,7 @@ This page outlines the required tools and rules used across student projects, wi
 ## Prettier Rules
 **:warning:PRETTIER MAY NOT BE IN USE CURRENTLY:warning:**
 
-<details>
-  <summary><strong>View Prettier Rules</strong></summary>
+  <strong>View Prettier Rules</strong>
   <br />
 
   Prettier is our primary code formatter for JavaScript, TypeScript, JSON, Markdown, CSS, and more.  
@@ -38,14 +37,12 @@ This page outlines the required tools and rules used across student projects, wi
   ### Read More:
   - [Official Prettier Documentation](https://prettier.io/docs/en/options.html)
 
-</details>
 
 ---
 
 ## ESLint Conventions
 
-<details>
-  <summary><strong>View ESLint Conventions</strong></summary>
+  <strong>View ESLint Conventions</strong>
   <br />
 
   ESLint catches bugs, enforces coding style, and ensures consistent behavior across JavaScript/TypeScript projects.
@@ -84,14 +81,12 @@ This page outlines the required tools and rules used across student projects, wi
   ### Read More:
   - [ESLint Documentation](https://eslint.org/docs/latest/)
 
-</details>
 
 ---
 
 ## Auto-Formatting Code
 
-<details>
-  <summary><strong>View Auto-Formatting Instructions</strong></summary>
+  <strong>View Auto-Formatting Instructions</strong>
   <br />
 
   Auto-formatting ensures consistency and saves time by fixing indentation, spacing, quotes, and more automatically.
@@ -128,14 +123,12 @@ This page outlines the required tools and rules used across student projects, wi
 
   Android Studio does not use Prettier for Kotlin/Java, but auto-formatting still improves consistency.
 
-</details>
 
 ---
 
 ## File & Folder Naming Standards
 
-<details>
-  <summary><strong>View Naming Standards</strong></summary>
+  <strong>View Naming Standards</strong>
   <br />
 
   Naming conventions ensure that codebases remain predictable and easy to navigate.
@@ -184,6 +177,5 @@ This page outlines the required tools and rules used across student projects, wi
   - For Python, group modules by function or purpose  
   - For SQL, group schema files by domain or migration number  
 
-</details>
 
 ---
