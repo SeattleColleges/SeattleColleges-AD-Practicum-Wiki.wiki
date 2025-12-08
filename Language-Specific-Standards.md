@@ -1,5 +1,3 @@
-# Language-Specific Standards
-
 Consistent coding standards help ensure that every team member writes clear, maintainable, and predictable code — regardless of language or IDE.  
 These guidelines give you a solid foundation of best practices, while separate subpages contain deeper explanations, examples, and project-specific requirements.
 
