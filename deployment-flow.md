@@ -146,21 +146,12 @@ Deployments must be reversible. A rollback plan must include:
 
 Each deployed project must contain:
 
-📌 **Deployment Section in `README.md`**
-📌 **`.env.example` file**
-📌 **Hosting provider chosen + account owner**
-📌 **Rollback instructions**
-📌 **Access list (who has deploy rights and expiration date)**
+📌 **Deployment Section in `README.md`**<br>
+📌 **`.env.example` file**<br>
+📌 **Hosting provider chosen + account owner**<br>
+📌 **Rollback instructions**<br>
+📌 **Access list (who has deploy rights and expiration date)**<br>
 
 > The goal is reproducible deployments, not one-time student experiments.
 
 ---
-
-### Next Page to Build
-We can now generate:
-
-📌 **Database Management**  
-or  
-🔐 **Environment Secrets & Permissions**
-
-Which would you like to write next?
