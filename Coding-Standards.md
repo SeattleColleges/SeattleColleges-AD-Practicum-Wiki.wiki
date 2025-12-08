@@ -25,7 +25,7 @@ Use the links below to navigate to specific subpages.
 
 ---
 
-## Language-Specific Standards
+## [Language-Specific Standards](language-specific-standards)
 
 Below are the available coding standards for each supported language.  
 Each link includes detailed conventions, examples, and best practices.
@@ -44,7 +44,7 @@ Optional page for any language used in specialty tracks or projects.
 
 ---
 
-## Linting & Formatting
+## [Linting & Formatting](linting-and-formatting)
 
 Proper linting and formatting helps ensure code consistency across the team.  
 These rules are enforced in most projects and must be followed before submitting a pull request.
