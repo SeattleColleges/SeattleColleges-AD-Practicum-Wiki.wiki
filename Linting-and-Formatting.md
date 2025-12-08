@@ -1,5 +1,3 @@
-# Linting & Formatting
-
 Consistent linting, formatting, and naming conventions ensure that all practicum codebases remain clean, readable, and predictable — regardless of which IDE or language you use.  
 This page outlines the required tools and rules used across student projects, with deeper details available in each section below.
 
