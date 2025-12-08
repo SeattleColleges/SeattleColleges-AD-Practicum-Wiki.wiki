@@ -1,5 +1,3 @@
-# Coding Standards
-
 This page outlines the core coding standards used across all practicum projects.  
 These standards ensure consistency, readability, and professionalism in student code — regardless of programming language or IDE.  
 Each section provides clear guidelines, examples, and tools that help you write clean, maintainable code.
