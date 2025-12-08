@@ -7,8 +7,7 @@ Use the sections below to learn the expectations for each language used in the p
 
 ## General Overview of Language Standards
 
-<details>
-  <summary><strong>View General Coding Standards Overview</strong></summary>
+  <strong>View General Coding Standards Overview</strong>
   <br />
 
   Regardless of language, our coding standards focus on:
@@ -41,14 +40,12 @@ Use the sections below to learn the expectations for each language used in the p
 
   These principles apply to *all* languages across the practicum.
 
-</details>
 
 ---
 
 ## JavaScript / TypeScript
 
-<details>
-  <summary><strong>View JavaScript / TypeScript Standards</strong></summary>
+  <strong>View JavaScript / TypeScript Standards</strong>
   <br />
 
   JavaScript and TypeScript are used across many practicum projects:  
@@ -76,14 +73,12 @@ Use the sections below to learn the expectations for each language used in the p
   ### Read More:
   - [JavaScript / TypeScript Standards](https://docs.aws.amazon.com/prescriptive-guidance/latest/best-practices-cdk-typescript-iac/typescript-best-practices.html)
 
-</details>
 
 ---
 
 ## Python
 
-<details>
-  <summary><strong>View Python Standards</strong></summary>
+  <strong>View Python Standards</strong>
   <br />
 
   Python is used for scripting, automation, data science, and backend components.
@@ -99,21 +94,19 @@ Use the sections below to learn the expectations for each language used in the p
 
   ### Virtual Environments
   Always create a virtual environment:
-  <```bash>
+  ```bash
   python -m venv venv
-  <```>
+  ```
 
   ### Read More:
   - [Python Standards](https://peps.python.org/pep-0008/)
 
-</details>
 
 ---
 
 ## SQL
 
-<details>
-  <summary><strong>View SQL Standards</strong></summary>
+  <strong>View SQL Standards</strong>
   <br />
 
   SQL is used in data-related assignments, backend services, and analysis tasks.
@@ -145,14 +138,12 @@ Use the sections below to learn the expectations for each language used in the p
   ### Read More:
   - [SQL Standards](https://www.metabase.com/learn/sql/working-with-sql/sql-best-practices)
 
-</details>
 
 ---
 
 ## Additional Languages
 
-<details>
-  <summary><strong>View Additional Languages Standards</strong></summary>
+  <strong>View Additional Languages Standards</strong>
   <br />
 
   Some practicum tracks or elective projects may use additional languages such as:
@@ -174,6 +165,5 @@ Use the sections below to learn the expectations for each language used in the p
   - Sample code formatting  
   - Any project-specific rules established by the team  
 
-</details>
 
 ---
