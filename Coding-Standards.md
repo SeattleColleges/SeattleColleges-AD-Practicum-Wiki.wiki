@@ -8,23 +8,6 @@ Use the links below to navigate to specific subpages.
 
 ---
 
-## Quick Navigation
-
-
-- [Language-Specific Standards](language-specific-standards)
-  - [JavaScript / TypeScript](language-specific-standards#javascript--typescript)
-  - [Python](language-specific-standards#python)
-  - [SQL](language-specific-standards#sql)
-  - [Additional Languages](language-specific-standards#additional-languages)
-
-- [Linting & Formatting](linting-and-formatting)
-  - [Prettier Rules](linting-and-formatting#prettier-rules)
-  - [ESLint Conventions](linting-and-formatting#eslint-conventions)
-  - [Auto-Formatting Code](linting-and-formatting#auto-formatting-code)
-  - [File & Folder Naming Standards](linting-and-formatting#file--folder-naming-standards)
-
----
-
 ## [Language-Specific Standards](language-specific-standards)
 
 Below are the available coding standards for each supported language.  
