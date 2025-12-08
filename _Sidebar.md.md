@@ -91,6 +91,7 @@
   <ul>
     <li><a href="deployment-flow">Deployment Flow</a></li>
     <li><a href="database-management">Database Management</a></li>
+    <li><a href="Environment-Secrets-&-Permissions">Environment Secrets & Permissions</a></li>
   </ul>
 </details>
 
