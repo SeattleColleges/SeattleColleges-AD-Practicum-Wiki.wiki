@@ -1,4 +1,4 @@
-Welcome to the Applications Development Practicum! This checklist is your starting point for setting up your environment and getting access to all team resources.
+Welcome to the Applications Development Practicum! This checklist is your starting point for setting up your environment and getting access to all team resources. Complete each step in order — if you get stuck, ask your instructor or a team lead on Slack.
 
 ---
 
@@ -13,8 +13,10 @@ To work effectively within the practicum, you must have the following accounts s
 | **GitHub** | **Primary code hub.** You should already have a GitHub account. To request access to project repositories, you must reach out to the TPM or Security Administrator. Be sure to add your name to your GitHub profile so we know who you are! |
 | **Slack** | **Day-to-day communication.** You should already be on Slack. If you are not, contact your instructor. |
 | **Figma** | **UI/UX Design.** Used for mockups, prototypes, and user experience flows. |
-| **Postman** | **API Testing.** Built-in API client for creating and sending HTTP, GraphQL, and gRPC requests to test API functionality and retrieve data. |
+| **Postman** | **API Testing.** Used to test and interact with backend endpoints during development. |
 | **Notion** | **Legacy Documentation.** Currently serves as a secondary wiki. If you are tasked with doing research, it is advised to make a Notion page so the rest of the team can see your work. You will need to request access for editing permissions from your instructor. |
+
+> **🙋 Need help with access?** Reach out to your instructor on Slack for Notion/Figma permissions, or the TPM/Security Administrator for GitHub repository access.
 
 ---
 
@@ -37,11 +39,13 @@ Install and configure all essential tools needed for development.
 
 These guides cover essential team processes, workflow, and professional conduct.
 
-* **Practicum Workflow:** Review the structure of our two-week sprints and meeting rhythm.
+* **Practicum Workflow:** Learn how the team runs two-week sprints, daily standups, and planning meetings.
     * ➡️ **[Agile Workflow](Agile-Workflow)** page
-* **GitHub Workflow:** Understand the 7-step process from Issue Creation to PR Review.
+
+* **GitHub Workflow:** Follow the 7-step process: Issue → Branch → Code → Commit → Push → PR → Review.
     * ➡️ **[GitHub Workflow](Guides-and-Resources#github-workflow)** guide
-* **Code of Conduct:** Review the professional and ethical standards for team membership.
+
+* **Code of Conduct:** Understand expectations around communication, professionalism, and collaboration.
     * ➡️ **[Code of Conduct](code-of-conduct)** section
 
 ---
