@@ -6,6 +6,47 @@ NWD creates a bridge between **education and industry**, offering graduates oppo
 
 ---
 
+## Active Projects
+
+### NWD Static Website
+
+Public-facing website for Next Wave Dev that provides information about the organization, its mission, services, and portfolio projects.
+
+Repository:
+https://github.com/next-wave-dev-org/nwd-static-website
+
+Wiki Page:
+[[Next Wave Dev (NWD) -- Static Website]]
+
+### NWD Central Hub Prototype
+
+Centralized platform designed to support collaboration, project coordination, onboarding, and operational workflows across Next Wave Dev teams and projects.
+
+Repository:
+https://github.com/ErmiyasHailemichael/nwd-central-hub-prototype
+
+Wiki Page:
+[[NWD Central Hub Prototype]]
+
+---
+
+## Cross-Linking Reference
+
+```md
+[[NWD Central Hub Prototype]]
+
+[Central Hub Project](NWD-Central-Hub-Prototype)
+
+[Tech Stack](NWD-Central-Hub-Prototype#tech-stack)
+
+[[Home]]
+
+[[Next Wave Dev (NWD) -- Static Website]]
+```
+
+---
+
+
 ## 🌐 Project Overview: `nwd-static-website`
 
 📍 Repository: https://github.com/next-wave-dev-org/nwd-static-website  
