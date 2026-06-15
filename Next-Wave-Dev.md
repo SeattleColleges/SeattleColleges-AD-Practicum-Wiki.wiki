@@ -1,10 +1,7 @@
-# Next Wave Dev (NWD) – Static Website
-
 **Next Wave Dev (NWD)** is a nonprofit organization supporting graduates of North Seattle College’s Application Development program. NWD partners with real clients who need technical solutions such as **websites, applications, and automation tools**, and provides these projects to developing engineers for paid or volunteer work experience.
 
 NWD creates a bridge between **education and industry**, offering graduates opportunities that build their portfolios and prepare them for employment.
 
----
 
 ## Active Projects
 
