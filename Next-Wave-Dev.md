@@ -23,7 +23,7 @@ Wiki Page:
 Centralized platform designed to support collaboration, project coordination, onboarding, and operational workflows across Next Wave Dev teams and projects.
 
 Repository:
-https://github.com/ErmiyasHailemichael/nwd-central-hub-prototype
+https://github.com/next-wave-dev-org/nwd-central-hub-prototype
 
 Wiki Page:
 [[NWD Central Hub Prototype]]
