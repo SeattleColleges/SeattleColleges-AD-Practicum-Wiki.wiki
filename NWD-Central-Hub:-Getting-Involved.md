@@ -1,5 +1,3 @@
-# NWD Central Hub: Getting Involved
-
 [[NWD Central Hub Prototype]] | [[Home]]
 
 ---
