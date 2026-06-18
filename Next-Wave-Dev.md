@@ -38,7 +38,7 @@ Wiki Page:
 
 [[Home]]
 
-[[Next Wave Dev (NWD) -- Static Website]]
+[[NWD Static Website]]
 ```
 
 ---
