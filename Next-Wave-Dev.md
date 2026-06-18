@@ -13,7 +13,7 @@ Repository:
 https://github.com/next-wave-dev-org/nwd-static-website
 
 Wiki Page:
-[[Next Wave Dev (NWD) - Static Website]]
+[[NWD Static Website]]
 
 ### NWD Central Hub Prototype
 
