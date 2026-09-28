@@ -237,8 +237,7 @@ Update if:
 
 ## Links to the Actual Files
 
-- [**[Status Sync Workflow](https://github.com/SeattleColleges/nsc-events-fullstack/blob/main/.github/workflows/project-status.yml)**](https://github.com/SeattleColleges/nsc-events-fullstack/blob/main/.github/workflows/project-status.yml)  
+- [**Status Sync Workflow**](https://github.com/SeattleColleges/nsc-events-fullstack/blob/main/.github/workflows/project-status.yml)  
 
-- [**[GitHub App Settings](https://github.com/organizations/SeattleColleges/settings/apps)**](https://github.com/organizations/SeattleColleges/settings/apps)
-
+- [**GitHub App Settings**](https://github.com/organizations/SeattleColleges/settings/apps)
 ---
