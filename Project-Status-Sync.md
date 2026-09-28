@@ -238,7 +238,6 @@ Update if:
 ## Links to the Actual Files
 
 - [**[Status Sync Workflow](https://github.com/SeattleColleges/nsc-events-fullstack/blob/main/.github/workflows/project-status.yml)**](https://github.com/SeattleColleges/nsc-events-fullstack/blob/main/.github/workflows/project-status.yml)  
-  > ⚠ Previous version of this wiki linked to `auto-assign.yml`. Verify the correct path before publishing.
 
 - [**[GitHub App Settings](https://github.com/organizations/SeattleColleges/settings/apps)**](https://github.com/organizations/SeattleColleges/settings/apps)
 
