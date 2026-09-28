@@ -240,4 +240,3 @@ Update if:
 - [**Status Sync Workflow**](https://github.com/SeattleColleges/nsc-events-fullstack/blob/main/.github/workflows/project-status.yml)  
 
 - [**GitHub App Settings**](https://github.com/organizations/SeattleColleges/settings/apps)
----
