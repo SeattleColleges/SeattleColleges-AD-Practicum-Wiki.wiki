@@ -235,10 +235,15 @@ These CLI best practices help you work safely and efficiently with Git, avoid me
   git blame <file>
   ```
 
-  ### Undo file changes (safe)
+  ### Discard unstaged edits to one tracked file
+
+  Run `git diff -- README.md` to see which edits would be lost. To discard them, run the following command.
+
   ```bash
-  git restore <file>
+  git restore -- README.md
   ```
+
+  This copies the indexed version of `README.md` into the working tree, overwriting unstaged edits. Any staged changes stay staged.
 
   ### Temporarily store work-in-progress
   ```bash
@@ -264,10 +269,15 @@ These CLI best practices help you work safely and efficiently with Git, avoid me
   git reset --soft HEAD~1
   ```
 
-  ### Reset a single file
+  ### Unstage a file and keep its working-tree contents
+
   ```bash
-  git restore <file>
+  git restore --staged -- README.md
   ```
+
+  This restores the index entry from `HEAD` and leaves the file on disk alone. If the staged version differs from the working file and you need both, save the staged version first. Unstaging creates no separate backup.
+
+  See the [Git restore manual](https://git-scm.com/docs/git-restore) for the default sources and destinations.
 
   ### If your branch diverged
   ```bash
