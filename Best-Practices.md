@@ -247,9 +247,14 @@ These CLI best practices help you work safely and efficiently with Git, avoid me
 
   ### Temporarily store work-in-progress
   ```bash
-  git stash
-  git stash pop
+  git status --short
+  git stash push --include-untracked -m "Pause onboarding edits"
+  git stash list
   ```
+
+  Choose the entry by its message. Inspect it with `git stash show --patch --include-untracked 'stash@{0}'`, substituting its current selector. To resume, `git stash apply --index 'stash@{0}'` attempts to restore the edits and their staging state while keeping the entry. Check both diffs and the restored files before dropping it. If application fails, keep the entry and inspect any partial changes.
+
+  The example includes untracked files and leaves ignored files on disk. Stashes stay local when you push a branch or clone on another computer. See the [Git stash manual](https://git-scm.com/docs/git-stash).
 
 </details>
 
